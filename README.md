@@ -25,3 +25,9 @@ xelatex main.tex
 | 行距 | `\linespread{1.15}` |
 | 标题后空白 | `\maketitle` 中的 `\vspace{1.4\baselineskip}` |
 | 章节间距 | `\ctexset` 中的 `beforeskip` / `afterskip` |
+
+## 环境要求
+
+```bash
+sudo apt install texlive-science texlive-xetex latexmk texlive-lang-chinese fonts-noto-cjk
+```
